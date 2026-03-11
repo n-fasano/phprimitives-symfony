@@ -1,0 +1,22 @@
+{
+    "name": "fasano/phprimitives-symfony",
+    "description": "Symfony extension for PHPrimitives.",
+    "type": "library",
+    "version": "1.0.0",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Nicolas Fasano",
+            "email": "fasano.nm@gmail.com"
+        }
+    ],
+    "require": {
+        "fasano/phprimitives": "^1.0",
+        "symfony/serializer": "^8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Fasano\\PHPrimitives\\Symfony\\": "src/"
+        }
+    }
+}
