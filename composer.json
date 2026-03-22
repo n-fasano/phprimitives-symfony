@@ -2,7 +2,7 @@
     "name": "fasano/phprimitives-symfony",
     "description": "Symfony extension for PHPrimitives.",
     "type": "library",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "license": "MIT",
     "authors": [
         {
